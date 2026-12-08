@@ -1,0 +1,13 @@
+# Basic Task B - Best Configuration Selection (最佳生成配置推薦)
+
+根據作業要求：「Submit all the generated .mid+.wav files, and for each prompt, specify the one you think that generates the best among different inference configurations」
+
+我們針對 3 首 Prompt 各生成 3 種配置 (cfg1: 保守穩定, cfg2: 標準平衡, cfg3: 創意豐富)，評選的最佳生成結果如下：
+
+| Prompt 樂曲 | 最佳推薦檔案 (Best Choice) | 採用的配置 | 評選理由 (Justification) |
+| :---: | :---: | :---: | :--- |
+| **001** | `001_cfg2.mid` / `001_cfg2.wav` | `cfg2` (Balanced) | 前 8 小節純伴奏原版無損過渡，第 9 小節旋律自然切入，和弦呼吸循環生動且伴奏聲部層次分明，無突兀炸音或跳針。 |
+| **002** | `002_cfg2.mid` / `002_cfg2.wav` | `cfg2` (Balanced) | 續寫旋律動機發展流暢，完美傳承 Prompt 的 108 BPM 節奏律動，Bridge 軌與 Piano 軌對位協調，無大小二度撞音。 |
+| **003** | `003_cfg2.mid` / `003_cfg2.wav` | `cfg2` (Balanced) | 旋律音高輪廓起伏自然，和弦進行具備豐富調性色彩，鋼琴伴奏維持每小節健全密度且正拍穩定著陸。 |
+
+所有 9 首檔案 (.mid 及 .wav) 皆完整存放於本資料夾中。

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Large Model Checkpoints (>100 MB; host via GitHub Releases or Google Drive)
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+checkpoints/**/*.ckpt
+*.pt
+*.pth
+
+# Dataset (POP909 raw & preprocessed data)
+POP909/
+data/
+data_chord/
+data_leadsheet/
+*.npy
+*.npz
+
+# Generated Outputs during local runs
+inference_output/
+output/
+output_threestage/
+temp_*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
