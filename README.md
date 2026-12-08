@@ -111,13 +111,16 @@ three-stage-symbolic-music-generation/
 
 ### Installation
 ```bash
-git clone https://github.com/<your-username>/three-stage-symbolic-music-generation.git
+git clone https://github.com/Allenisanoob/three-stage-symbolic-music-generation.git
 cd three-stage-symbolic-music-generation
 pip install -r requirements.txt
 ```
 
 ### Pretrained Checkpoints
-Due to GitHub's 100 MB file size limit, pretrained `.pt` weights (`checkpoints/chord/best_checkpoint.pt`, `checkpoints/leadsheet/best_checkpoint.pt`, `checkpoints/arranger/best_checkpoint.pt`) are hosted via **GitHub Releases** *(or external cloud link)*. Place them under their respective `checkpoints/<stage>/` directories before running inference.
+Due to GitHub's 100 MB file size limit, pretrained `.pt` weights are hosted on [**GitHub Releases**](https://github.com/Allenisanoob/three-stage-symbolic-music-generation/releases). Download the three checkpoints and place them under `checkpoints/`:
+- `checkpoints/chord/best_checkpoint.pt` (Stage 1 Chord Skeleton, 1.01M)
+- `checkpoints/leadsheet/best_checkpoint.pt` (Stage 2 Lead Sheet, 40.2M)
+- `checkpoints/arranger/best_checkpoint.pt` (Stage 3 Arranger, 40.2M)
 
 ### Running Inference
 ```bash
